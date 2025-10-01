@@ -170,7 +170,6 @@
         context
     )
 )
-
 ;; Add revenue to content
 (define-public (add-revenue (content-id uint) (amount uint))
     (let
