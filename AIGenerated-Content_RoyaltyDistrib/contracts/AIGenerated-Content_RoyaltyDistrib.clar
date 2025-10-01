@@ -194,7 +194,6 @@
         (ok true)
     )
 )
-
 ;; Distribute royalties for a specific content
 (define-public (distribute-royalties (content-id uint))
     (let
