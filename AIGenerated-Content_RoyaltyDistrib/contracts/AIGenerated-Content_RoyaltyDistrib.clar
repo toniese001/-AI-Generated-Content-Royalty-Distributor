@@ -246,7 +246,6 @@
 (define-private (create-distribution-context (contributor principal))
     contributor
 )
-
 ;; Distribute to individual contributor
 (define-private (distribute-to-contributor 
     (contributor principal)
