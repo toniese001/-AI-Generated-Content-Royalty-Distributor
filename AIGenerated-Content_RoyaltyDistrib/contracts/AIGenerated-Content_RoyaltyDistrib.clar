@@ -154,7 +154,6 @@
 (define-private (get-contributor-principal (contributor { contributor: principal, role: (string-ascii 50), percentage: uint }))
     (get contributor contributor)
 )
-
 ;; Helper to set individual contributor
 (define-private (set-contributor 
     (contributor { contributor: principal, role: (string-ascii 50), percentage: uint })
