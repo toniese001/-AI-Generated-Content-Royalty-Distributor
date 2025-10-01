@@ -50,7 +50,6 @@
     { user: principal }
     { amount: uint }
 )
-
 ;; Revenue tracking per content
 (define-map content-revenue
     { content-id: uint }
