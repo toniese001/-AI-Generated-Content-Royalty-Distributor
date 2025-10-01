@@ -275,7 +275,6 @@
         false
     )
 )
-
 ;; Withdraw pending royalties
 (define-public (withdraw-royalties)
     (let
