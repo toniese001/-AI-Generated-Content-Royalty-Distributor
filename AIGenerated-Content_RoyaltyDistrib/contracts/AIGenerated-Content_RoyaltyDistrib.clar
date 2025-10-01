@@ -97,7 +97,6 @@
 (define-private (calculate-net-amount (amount uint))
     (- amount (calculate-platform-fee amount))
 )
-
 ;; Register new AI-generated content
 (define-public (register-content 
     (content-id uint)
