@@ -145,7 +145,6 @@
         (ok content-id)
     )
 )
-
 ;; Helper to get percentage from contributor tuple
 (define-private (get-percentage (contributor { contributor: principal, role: (string-ascii 50), percentage: uint }))
     (get percentage contributor)
