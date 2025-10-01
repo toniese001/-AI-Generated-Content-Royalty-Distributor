@@ -39,7 +39,6 @@
         total-earned: uint
     }
 )
-
 ;; Track all contributors for a content piece
 (define-map content-contributor-list
     { content-id: uint }
